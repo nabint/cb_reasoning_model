@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+Qwen3-4B-Think
+unsloth_compiled_cache
+all-mpnet-base-v2
+outputs
+lora
